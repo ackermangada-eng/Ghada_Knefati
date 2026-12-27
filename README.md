@@ -1,5 +1,5 @@
 # Ghada_Knefati
-### Hi there, I'm Ghada 👋
+### *Hi* *there*, *I'm* *Ghada* 👋
 
 I am a developer passionate about turning ideas into code and constantly improving my technical skills. When I am not coding, I enjoy expressing my creative side through art 🎨.
 
